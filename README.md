@@ -47,3 +47,12 @@ Or run the two sides separately: `npm run seller` in one terminal, `npm run agen
 | `verify-tx.mjs` | read-only check of a transaction on Base |
 
 Keys stay in `.env`, which is git-ignored.
+
+## Licence and names
+
+© 2026 Plavena (proprietorship of Harsh Dhillon). The code in this repository is open source under the [MIT licence](LICENSE). You may use, change and share it, including commercially, if you keep the copyright and licence notice.
+
+The MIT licence covers this code only. It does not cover:
+
+- the NGT Chain and AgentExec names and logos. If you publish a changed version, please use your own name so nobody thinks it is official;
+- the hosted services and private software behind ngtchain.com and agentexec.dev.
